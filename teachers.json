@@ -1,0 +1,7 @@
+{
+  "teachers": {
+    "john_doe": "password123",
+    "jane_smith": "secure456",
+    "mr_wilson": "teacherpass789"
+  }
+}
